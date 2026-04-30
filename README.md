@@ -1,31 +1,31 @@
-# 🛒 Loja Online App
+# 📦 Loja Online App
 
 Aplicativo mobile desenvolvido com **React Native (Expo)** como parte de uma avaliação acadêmica.
 O projeto demonstra navegação entre telas, gerenciamento de estado global e tipagem com TypeScript.
 
 ---
 
-## 📱 Funcionalidades
+## ✨ Funcionalidades
 
-* 🔐 **Tela de Login**
+* 🧾 **Tela de Login**
 
   * Usuário digita o nome
   * Dados são salvos globalmente (Context API)
   * Redirecionamento para a Home
 
-* 🏠 **Tela Home**
+* 🖥️ **Tela Home**
 
   * Exibe: *"Bem-vindo, {nome}"*
   * Botão para acessar o perfil
 
-* 👤 **Tela Perfil**
+* 🙍‍♂️ **Tela Perfil**
 
   * Mostra o nome do usuário
   * Botões de ação com alertas
 
 ---
 
-## 🚀 Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
 
 * React Native + Expo
 * React Navigation (Stack Navigator)
@@ -34,29 +34,29 @@ O projeto demonstra navegação entre telas, gerenciamento de estado global e ti
 
 ---
 
-## ⚙️ Como executar o projeto
+## 🚦 Como executar o projeto
 
 ### 1. Clonar o repositório
 
-```bash
+```bash id="r1k5zy"
 git clone https://github.com/gabisosares/loja-online-app.git
 ```
 
 ### 2. Acessar a pasta do projeto
 
-```bash
+```bash id="7kgf6p"
 cd loja-online-app/LojaOnline
 ```
 
 ### 3. Instalar as dependências
 
-```bash
+```bash id="6gxd78"
 npm install
 ```
 
 ### 4. Iniciar o projeto
 
-```bash
+```bash id="y8f6i8"
 npx expo start
 ```
 
@@ -67,9 +67,9 @@ npx expo start
 
 ---
 
-## 📁 Estrutura do projeto
+## 🗂️ Estrutura do projeto
 
-```
+```id="shtzrg"
 LojaOnline/
 │
 ├── src/
@@ -84,15 +84,15 @@ LojaOnline/
 
 ---
 
-## 🧠 Conceitos aplicados
+## 🧩 Conceitos aplicados
 
-* 📌 Navegação entre telas com Stack Navigator
-* 📌 Compartilhamento de dados com Context API
-* 📌 Tipagem segura com TypeScript
+* 🔄 Navegação entre telas com Stack Navigator
+* 🌐 Compartilhamento de dados com Context API
+* 🧪 Tipagem segura com TypeScript
 
 ---
 
 ## 👩‍💻 Autor
 
 **gabissoares**
-GitHub: https://github.com/gabisosares
+GitHub: https://github.com/gabissoares
