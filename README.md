@@ -1,49 +1,98 @@
-# Loja Online App
+# 🛒 Loja Online App
 
-Aplicativo mobile desenvolvido em React Native (Expo) como parte da avaliação da disciplina. O app implementa navegação entre telas (Stack Navigator), gerenciamento de estado global com Context API e tipagem com TypeScript.
+Aplicativo mobile desenvolvido com **React Native (Expo)** como parte de uma avaliação acadêmica.
+O projeto demonstra navegação entre telas, gerenciamento de estado global e tipagem com TypeScript.
 
-## Funcionalidades
+---
 
-- **Tela de Login**: o usuário digita seu nome e é redirecionado para a Home.
-- **Tela Home**: exibe uma saudação personalizada ("Bem-vindo, {nome}") e um botão para acessar o Perfil.
-- **Tela Perfil**: mostra o nome do usuário (vindo do Context) e dois botões "Salvar" que exibem alertas diferentes.
+## 📱 Funcionalidades
 
-## Tecnologias utilizadas
+* 🔐 **Tela de Login**
 
-- [React Native](https://reactnative.dev/) + [Expo](https://expo.dev/)
-- [React Navigation](https://reactnavigation.org/) (Native Stack)
-- [Context API](https://react.dev/reference/react/createContext) para estado global
-- [TypeScript](https://www.typescriptlang.org/)
+  * Usuário digita o nome
+  * Dados são salvos globalmente (Context API)
+  * Redirecionamento para a Home
 
-## Como executar o projeto localmente
+* 🏠 **Tela Home**
 
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/gabissoares/loja-online-app.git
-Acesse a pasta do projeto:
+  * Exibe: *"Bem-vindo, {nome}"*
+  * Botão para acessar o perfil
 
-bash
+* 👤 **Tela Perfil**
+
+  * Mostra o nome do usuário
+  * Botões de ação com alertas
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+* React Native + Expo
+* React Navigation (Stack Navigator)
+* Context API (estado global)
+* TypeScript
+
+---
+
+## ⚙️ Como executar o projeto
+
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/gabisosares/loja-online-app.git
+```
+
+### 2. Acessar a pasta do projeto
+
+```bash
 cd loja-online-app/LojaOnline
-Instale as dependências:
+```
 
-bash
+### 3. Instalar as dependências
+
+```bash
 npm install
-Inicie o servidor Expo:
+```
 
-bash
+### 4. Iniciar o projeto
+
+```bash
 npx expo start
-Escaneie o QR Code com o aplicativo Expo Go (disponível na Play Store / App Store).
+```
 
-Estrutura do projeto
-text
+### 5. Executar no celular
+
+* Instale o app **Expo Go**
+* Escaneie o QR Code exibido no terminal
+
+---
+
+## 📁 Estrutura do projeto
+
+```
 LojaOnline/
+│
 ├── src/
-│   ├── contexts/       # Context API (UserContext)
-│   ├── screens/        # Telas (Login, Home, Perfil)
-│   └── types/          # Definição de tipos das rotas
-├── App.tsx             # Configuração principal da navegação
+│   ├── contexts/     # Context API (UserContext)
+│   ├── screens/      # Telas (Login, Home, Perfil)
+│   └── types/        # Tipagem das rotas
+│
+├── App.tsx           # Configuração da navegação
 ├── package.json
 └── tsconfig.json
+```
 
-Autor
-gabissoares – GitHub
+---
+
+## 🧠 Conceitos aplicados
+
+* 📌 Navegação entre telas com Stack Navigator
+* 📌 Compartilhamento de dados com Context API
+* 📌 Tipagem segura com TypeScript
+
+---
+
+## 👩‍💻 Autor
+
+**gabissoares**
+GitHub: https://github.com/gabisosares
