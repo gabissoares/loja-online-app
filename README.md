@@ -39,7 +39,7 @@ O projeto demonstra navegação entre telas, gerenciamento de estado global e ti
 ### 1. Clonar o repositório
 
 ```bash id="r1k5zy"
-git clone https://github.com/gabisosares/loja-online-app.git
+git clone https://github.com/gabissosares/loja-online-app.git
 ```
 
 ### 2. Acessar a pasta do projeto
