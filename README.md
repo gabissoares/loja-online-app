@@ -18,10 +18,9 @@ O projeto demonstra navegação entre telas, gerenciamento de estado global e ti
   * Exibe: *"Bem-vindo, {nome}"*
   * Botão para acessar o perfil
 
-* 🙍‍♂️ **Tela Perfil**
+* 🙍‍♀️ **Tela Perfil**
 
-  * Mostra o nome do usuário
-  * Botões de ação com alertas
+  * Mostra o nome do usuário (vindo do Context)
 
 ---
 
@@ -38,25 +37,25 @@ O projeto demonstra navegação entre telas, gerenciamento de estado global e ti
 
 ### 1. Clonar o repositório
 
-```bash id="r1k5zy"
-git clone https://github.com/gabissosares/loja-online-app.git
+```bash
+git clone https://github.com/gabissoares/loja-online-app.git
 ```
 
 ### 2. Acessar a pasta do projeto
 
-```bash id="7kgf6p"
+```bash
 cd loja-online-app/LojaOnline
 ```
 
 ### 3. Instalar as dependências
 
-```bash id="6gxd78"
+```bash
 npm install
 ```
 
 ### 4. Iniciar o projeto
 
-```bash id="y8f6i8"
+```bash
 npx expo start
 ```
 
@@ -69,7 +68,7 @@ npx expo start
 
 ## 🗂️ Estrutura do projeto
 
-```id="shtzrg"
+```text
 LojaOnline/
 │
 ├── src/
@@ -96,3 +95,4 @@ LojaOnline/
 
 **gabissoares**
 GitHub: https://github.com/gabissoares
+
